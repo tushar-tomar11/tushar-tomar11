@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Style Generator</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 12px; width: 340px; }
+      textarea, input, select, button { width: 100%; margin-top: 8px; box-sizing: border-box; }
+      .row { margin-top: 8px; }
+      #result { white-space: pre-wrap; background: #f7f7f7; padding: 8px; border-radius: 6px; min-height: 80px; }
+      .small { font-size: 12px; color: #666; }
+    </style>
+  </head>
+  <body>
+    <h3>LinkedIn Style Generator</h3>
+    <button id="analyzeBtn">Analyze Current Page Style</button>
+    <div class="row small" id="status">Idle</div>
+
+    <div class="row">
+      <label for="topic">Topic</label>
+      <input id="topic" placeholder="e.g. Lessons from shipping v1" />
+    </div>
+
+    <div class="row">
+      <label for="tone">Tone</label>
+      <select id="tone">
+        <option value="original">Original style</option>
+        <option value="professional">Professional</option>
+        <option value="casual">Casual</option>
+        <option value="inspirational">Inspirational</option>
+      </select>
+    </div>
+
+    <div class="row">
+      <label for="length">Length</label>
+      <select id="length">
+        <option value="short">Short</option>
+        <option value="medium" selected>Medium</option>
+        <option value="long">Long</option>
+      </select>
+    </div>
+
+    <button id="generateBtn">Generate Draft</button>
+
+    <div class="row">
+      <label>Output</label>
+      <div id="result"></div>
+      <button id="copyBtn">Copy</button>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
